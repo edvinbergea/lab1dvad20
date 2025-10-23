@@ -1,0 +1,13 @@
+{
+    "l1_bw": 20,
+    "l2_bw": 20,
+    "l3_bw": 20,
+    "delay": "1ms",
+    "test_time": 10,
+    "flow_type": 1,
+    "flow_rate_range": [1, 11],
+    "repetitions": 10,
+    "randomize_hosts": true,
+    "source": "h1",
+    "sink": "h2"
+}
